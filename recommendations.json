@@ -1,0 +1,1916 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-06-23",
+  "amazonTag": "rockyriver-20",
+  "disclosure": "As an Amazon Associate I earn from qualifying purchases.",
+  "imageBase": "https://raw.githubusercontent.com/ejfortuna7/driftlogic-data/main/img/tackle/",
+  "notes": "Condition-aware tackle data. Engine: first matching rule (top-to-bottom) wins, else gear.items (default). when-keys: clarity/temp/depth/hatch; a key matches if the live value is in its list. current does not affect picks.",
+  "species": {
+    "steelhead": {
+      "label": "Steelhead",
+      "gear": {
+        "fly": {
+          "label": "Recommended Flies",
+          "rules": [
+            {
+              "when": {
+                "hatch": [
+                  "egg"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Glo Bug Egg #10&ndash;12",
+                  "note": "The Rocky River staple; dead-drift through tailouts",
+                  "image": "steelhead-fly-glo-bug-egg-10-12.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Sucker Spawn",
+                  "note": "Pale or orange on a drag-free drift",
+                  "image": "steelhead-fly-sucker-spawn.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Soft-bead Egg Fly",
+                  "note": "Match bead size to clarity",
+                  "image": "steelhead-fly-soft-bead-egg-fly.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Crystal Meth Egg #10&ndash;12",
+                  "note": "Bright egg cluster for cold or stained water",
+                  "image": "steelhead-fly-crystal-meth-egg-10-12.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Estaz Egg (chartreuse) #8",
+                  "note": "Flashy egg when fish want a target",
+                  "image": "steelhead-fly-estaz-egg-chartreuse-8.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "hatch": [
+                  "bwo"
+                ]
+              },
+              "items": [
+                {
+                  "name": "BWO Sparkle Dun #18&ndash;20",
+                  "note": "Match the hatch on overcast afternoons",
+                  "image": "steelhead-fly-bwo-sparkle-dun-18-20.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Pheasant Tail Nymph #16&ndash;18",
+                  "note": "Drift below the dry",
+                  "image": "steelhead-fly-pheasant-tail-nymph-16-18.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "RS2 Emerger #20",
+                  "note": "In the film as fish key on emergers",
+                  "image": "steelhead-fly-rs2-emerger-20.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "BWO Parachute #18&ndash;20",
+                  "note": "Visible dry on the surface film",
+                  "image": "steelhead-fly-bwo-parachute-18-20.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "WD-40 Emerger #20",
+                  "note": "Just under the surface in slow seams",
+                  "image": "steelhead-fly-wd-40-emerger-20.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "hatch": [
+                  "caddis"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Elk Hair Caddis #14&ndash;16",
+                  "note": "Skate or dead-drift over riffles",
+                  "image": "steelhead-fly-elk-hair-caddis-14-16.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Soft Hackle #14",
+                  "note": "Swing the pupa at dusk",
+                  "image": "steelhead-fly-soft-hackle-14.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Caddis Pupa #16",
+                  "note": "Subsurface during the hatch",
+                  "image": "steelhead-fly-caddis-pupa-16.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Green Caddis Larva #14",
+                  "note": "Searching nymph through the riffles",
+                  "image": "steelhead-fly-green-caddis-larva-14.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "X-Caddis #16",
+                  "note": "Trailing-shuck emerger in the film",
+                  "image": "steelhead-fly-x-caddis-16.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "hatch": [
+                  "midge"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Zebra Midge #18&ndash;20",
+                  "note": "Tiny nymph in slow, clear water",
+                  "image": "steelhead-fly-zebra-midge-18-20.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Griffiths Gnat #18",
+                  "note": "Cluster on the surface in soft water",
+                  "image": "steelhead-fly-griffiths-gnat-18.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Midge Emerger #20",
+                  "note": "Greased-leader in the film",
+                  "image": "steelhead-fly-midge-emerger-20.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Black Beauty #20&ndash;22",
+                  "note": "Dropper in slow, clear runs",
+                  "image": "steelhead-fly-black-beauty-20-22.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "RS2 #22",
+                  "note": "Tiny emerger when fish are picky",
+                  "image": "steelhead-fly-rs2-22.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "hatch": [
+                  "stonefly"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Stonefly Nymph #8&ndash;10",
+                  "note": "Dead-drift deep along the rocks",
+                  "image": "steelhead-fly-stonefly-nymph-8-10.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Rubber-Leg Stone #6&ndash;8",
+                  "note": "Bounce the bottom of runs",
+                  "image": "steelhead-fly-rubber-leg-stone-6-8.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Prince Nymph #12",
+                  "note": "Searching dropper",
+                  "image": "steelhead-fly-prince-nymph-12.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Copper John #12&ndash;14",
+                  "note": "Weighted dropper to get down",
+                  "image": "steelhead-fly-copper-john-12-14.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Hares Ear Nymph #12",
+                  "note": "Natural searching pattern",
+                  "image": "steelhead-fly-hares-ear-nymph-12.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "clarity": [
+                  "muddy"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Dark Intruder #2&ndash;4",
+                  "note": "Big, dark profile fish can find in dirty water",
+                  "image": "steelhead-fly-dark-intruder-2-4.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Egg-Sucking Leech",
+                  "note": "Swing slow through soft holding water",
+                  "image": "steelhead-fly-egg-sucking-leech.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Pink Worm",
+                  "note": "High-vis along the bottom in bank eddies",
+                  "image": "steelhead-fly-pink-worm.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Estaz Egg (chartreuse/orange) #8",
+                  "note": "Bright, flashy egg for low visibility",
+                  "image": "steelhead-fly-estaz-egg-chartreuse-orange-8.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Black/Blue Woolly Bugger #4",
+                  "note": "Dark silhouette swung through the slots",
+                  "image": "steelhead-fly-black-blue-woolly-bugger-4.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "temp": [
+                  "frigid",
+                  "cold"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Glo Bug Egg #10&ndash;12",
+                  "note": "Dead-drift the tailouts; the winter staple",
+                  "image": "steelhead-fly-glo-bug-egg-10-12.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Stonefly Nymph #8&ndash;10",
+                  "note": "Add shot to reach the deeper slots",
+                  "image": "steelhead-fly-stonefly-nymph-8-10.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Sucker Spawn",
+                  "note": "Natural orange or pale, drag-free",
+                  "image": "steelhead-fly-sucker-spawn.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Crystal Meth Egg #10&ndash;12",
+                  "note": "Bright egg for cold, clear flows",
+                  "image": "steelhead-fly-crystal-meth-egg-10-12.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Hares Ear Nymph #12&ndash;14",
+                  "note": "Natural dropper below the egg",
+                  "image": "steelhead-fly-hares-ear-nymph-12-14.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "Glo Bug Egg #10&ndash;12",
+              "note": "Dead-drift the runs and tailouts",
+              "image": "steelhead-fly-glo-bug-egg-10-12.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "Pheasant Tail Nymph #10&ndash;14",
+              "note": "Natural dropper below the egg",
+              "image": "steelhead-fly-pheasant-tail-nymph-10-14.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "Marabou Spey Fly",
+              "note": "Swing through classic runs in prime temps",
+              "image": "steelhead-fly-marabou-spey-fly.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "Egg-Sucking Leech (black/purple)",
+              "note": "Swing the soft inside seams",
+              "image": "steelhead-fly-egg-sucking-leech-black-purple.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Green Caddis Larva #14",
+              "note": "Searching nymph when fish are active",
+              "image": "steelhead-fly-green-caddis-larva-14.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        },
+        "spin": {
+          "label": "Recommended Spoons & Spinners",
+          "rules": [
+            {
+              "when": {
+                "clarity": [
+                  "clear"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Silver/Gold Spoon (Little Cleo, 1/4&ndash;3/8 oz)",
+                  "note": "Cast up and across; sink, then slow-roll just off bottom",
+                  "image": "steelhead-spin-silver-gold-spoon-little-cleo-1-4-3-8-oz.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Silver Inline Spinner (Vibrax / Mepps #3)",
+                  "note": "Retrieve just fast enough to feel the blade",
+                  "image": "steelhead-spin-silver-inline-spinner-vibrax-mepps-3.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Float + 1/16 oz jig and maggots",
+                  "note": "Suspend just off bottom through runs",
+                  "image": "steelhead-spin-float-1-16-oz-jig-and-maggots.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Natural soft bead (8&ndash;10 mm) under a float",
+                  "note": "Subtle egg in clear water",
+                  "image": "steelhead-spin-natural-soft-bead-8-10-mm-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Kwikfish / Mag Lip plug",
+                  "note": "Wobble through the deeper runs",
+                  "image": "steelhead-spin-kwikfish-mag-lip-plug.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "clarity": [
+                  "muddy"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Chartreuse/Orange Spoon",
+                  "note": "Loud, bright profile for low visibility",
+                  "image": "steelhead-spin-chartreuse-orange-spoon.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Bright jig (chartreuse/pink) under a float",
+                  "note": "Slow it down near the bottom",
+                  "image": "steelhead-spin-bright-jig-chartreuse-pink-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "14 mm bright bead drifted on bottom",
+                  "note": "Bounce through holding water",
+                  "image": "steelhead-spin-14-mm-bright-bead-drifted-on-bottom.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Colorado-blade Spinner (chartreuse)",
+                  "note": "Max vibration so fish find it",
+                  "image": "steelhead-spin-colorado-blade-spinner-chartreuse.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Cured spawn sac (bright mesh)",
+                  "note": "Scent and bulk in dirty water",
+                  "image": "steelhead-spin-cured-spawn-sac-bright-mesh.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "Gold/Orange Spoon (Little Cleo)",
+              "note": "Flash and contrast for stained flow",
+              "image": "steelhead-spin-gold-orange-spoon-little-cleo.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "Chartreuse-blade Vibrax Spinner",
+              "note": "Slow, steady retrieve",
+              "image": "steelhead-spin-chartreuse-blade-vibrax-spinner.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "Pink/Orange jig under a float",
+              "note": "Drift the seams just off bottom",
+              "image": "steelhead-spin-pink-orange-jig-under-a-float.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "10&ndash;12 mm orange bead under a float",
+              "note": "Drift the runs just off bottom",
+              "image": "steelhead-spin-10-12-mm-orange-bead-under-a-float.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Cured spawn sac",
+              "note": "Natural scent during the egg bite",
+              "image": "steelhead-spin-cured-spawn-sac.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        },
+        "pin": {
+          "label": "Recommended Beads & Jigs",
+          "rules": [
+            {
+              "when": {
+                "clarity": [
+                  "clear"
+                ]
+              },
+              "items": [
+                {
+                  "name": "8 mm soft bead (natural / peach)",
+                  "note": "Drift drag-free just off bottom",
+                  "image": "steelhead-pin-8-mm-soft-bead-natural-peach.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "1/16 oz jig + maggots (black/white)",
+                  "note": "Suspend through the runs",
+                  "image": "steelhead-pin-1-16-oz-jig-maggots-black-white.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Stonefly nymph under the float",
+                  "note": "Bounce the deeper slots",
+                  "image": "steelhead-pin-stonefly-nymph-under-the-float.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Natural spawn sac (light mesh)",
+                  "note": "Subtle scent in clear water",
+                  "image": "steelhead-pin-natural-spawn-sac-light-mesh.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Pheasant Tail nymph under the float",
+                  "note": "Natural dropper through the runs",
+                  "image": "steelhead-pin-pheasant-tail-nymph-under-the-float.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "clarity": [
+                  "muddy"
+                ]
+              },
+              "items": [
+                {
+                  "name": "14&ndash;19 mm bead (bright orange/chartreuse)",
+                  "note": "Big bright target in dirty water",
+                  "image": "steelhead-pin-14-19-mm-bead-bright-orange-chartreuse.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Chartreuse jig under the float",
+                  "note": "Slow and low near the bottom",
+                  "image": "steelhead-pin-chartreuse-jig-under-the-float.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Cured spawn sac",
+                  "note": "Scent and bulk help fish find it",
+                  "image": "steelhead-pin-cured-spawn-sac.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Pink worm under the float",
+                  "note": "High-vis profile near the bottom",
+                  "image": "steelhead-pin-pink-worm-under-the-float.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Estaz egg fly (chartreuse)",
+                  "note": "Flash for low visibility",
+                  "image": "steelhead-pin-estaz-egg-fly-chartreuse.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "10&ndash;12 mm bead (orange/pink)",
+              "note": "Visible egg imitation through the runs",
+              "image": "steelhead-pin-10-12-mm-bead-orange-pink.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "1/8 oz pink jig + maggots",
+              "note": "Drift the seams just off bottom",
+              "image": "steelhead-pin-1-8-oz-pink-jig-maggots.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "Cured spawn sac",
+              "note": "Naturals shine during the egg bite",
+              "image": "steelhead-pin-cured-spawn-sac.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "8 mm soft bead (peach/natural)",
+              "note": "Match the egg drift in stained flow",
+              "image": "steelhead-pin-8-mm-soft-bead-peach-natural.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Stonefly nymph under the float",
+              "note": "Dropper for the deeper slots",
+              "image": "steelhead-pin-stonefly-nymph-under-the-float.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        }
+      }
+    },
+    "smallmouth": {
+      "label": "Smallmouth Bass",
+      "gear": {
+        "fly": {
+          "label": "Recommended Flies",
+          "rules": [
+            {
+              "when": {
+                "temp": [
+                  "warm",
+                  "hot"
+                ],
+                "depth": [
+                  "shallow"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Deer Hair Popper #4-6",
+                  "note": "Topwater over the flats at dawn and dusk",
+                  "image": "smallmouth-fly-deer-hair-popper-4-6.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Sneaky Pete Popper #6",
+                  "note": "Subtle topwater along the bank",
+                  "image": "smallmouth-fly-sneaky-pete-popper-6.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Olive Goby Streamer #4-6",
+                  "note": "Strip along the rocky banks",
+                  "image": "smallmouth-fly-olive-goby-streamer-4-6.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Chartreuse/white Clouser #4",
+                  "note": "Dart over the flats for active fish",
+                  "image": "smallmouth-fly-chartreuse-white-clouser-4.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Crayfish Pattern #6",
+                  "note": "Crawl through the rocks",
+                  "image": "smallmouth-fly-crayfish-pattern-6.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "clarity": [
+                  "muddy",
+                  "stained"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Chartreuse/white Clouser Minnow #4",
+                  "note": "Bright baitfish profile for off-color water",
+                  "image": "smallmouth-fly-chartreuse-white-clouser-minnow-4.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Black/olive bulky Bugger #2",
+                  "note": "Dark, high-contrast silhouette in stained current",
+                  "image": "smallmouth-fly-black-olive-bulky-bugger-2.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Gold Clouser #4",
+                  "note": "Flash over the rocks in stained flow",
+                  "image": "smallmouth-fly-gold-clouser-4.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "White Murdich Minnow #4",
+                  "note": "Pushes water and shows up in low visibility",
+                  "image": "smallmouth-fly-white-murdich-minnow-4.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Chartreuse crayfish pattern #6",
+                  "note": "Crawl bottom with a visible color",
+                  "image": "smallmouth-fly-chartreuse-crayfish-pattern-6.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "temp": [
+                  "frigid",
+                  "cold"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Olive sculpin streamer #4",
+                  "note": "Slow swing low through the deeper pools",
+                  "image": "smallmouth-fly-olive-sculpin-streamer-4.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Brown Woolly Bugger #6",
+                  "note": "Dead-drift deep and slow for cold fish",
+                  "image": "smallmouth-fly-brown-woolly-bugger-6.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Marabou leech (natural)",
+                  "note": "Crawl near bottom through holding water",
+                  "image": "smallmouth-fly-marabou-leech-natural.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Goby streamer (natural) #4",
+                  "note": "Slow strip over rock - skip the fast stripping",
+                  "image": "smallmouth-fly-goby-streamer-natural-4.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Small Clouser (natural) #6",
+                  "note": "Subtle profile for a sluggish bite",
+                  "image": "smallmouth-fly-small-clouser-natural-6.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "Olive Goby / Sculpin Streamer #4-6",
+              "note": "Strip and pause over rocky bottom",
+              "image": "smallmouth-fly-olive-goby-sculpin-streamer-4-6.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "Crayfish Pattern #6",
+              "note": "Crawl through the rocks - a Rocky River staple",
+              "image": "smallmouth-fly-crayfish-pattern-6.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "Clouser Minnow (olive/white) #4",
+              "note": "Cover seams and current breaks",
+              "image": "smallmouth-fly-clouser-minnow-olive-white-4.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "Woolly Bugger (olive/black) #6",
+              "note": "Dead-drift or swing the seams",
+              "image": "smallmouth-fly-woolly-bugger-olive-black-6.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Murdich Minnow #4",
+              "note": "Baitfish profile through the deeper pools",
+              "image": "smallmouth-fly-murdich-minnow-4.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        },
+        "spin": {
+          "label": "Recommended Lures",
+          "rules": [
+            {
+              "when": {
+                "clarity": [
+                  "muddy",
+                  "stained"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Rebel Craw (rocky sections)",
+                  "note": "Crank tight to the rocks",
+                  "image": "smallmouth-spin-rebel-craw-rocky-sections.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Chartreuse Spinnerbait",
+                  "note": "Vibration and flash in off-color water",
+                  "image": "smallmouth-spin-chartreuse-spinnerbait.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "3 in Tube &mdash; dark/black",
+                  "note": "Bottom-drag the seams",
+                  "image": "smallmouth-spin-3-in-tube-dark-black.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Chatterbait (chartreuse/white)",
+                  "note": "Thump through stained current",
+                  "image": "smallmouth-spin-chatterbait-chartreuse-white.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Colorado-blade Spinner (gold)",
+                  "note": "Slow-roll the seams",
+                  "image": "smallmouth-spin-colorado-blade-spinner-gold.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "temp": [
+                  "frigid",
+                  "cold"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Drop-shot worm",
+                  "note": "Finesse over rock when the bite is tough",
+                  "image": "smallmouth-spin-drop-shot-worm.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Ned Rig &mdash; green pumpkin",
+                  "note": "Slow and subtle in deeper pools",
+                  "image": "smallmouth-spin-ned-rig-green-pumpkin.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "3 in Tube &mdash; natural",
+                  "note": "Dead-drag the bottom",
+                  "image": "smallmouth-spin-3-in-tube-natural.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Hair jig (brown/olive) 1/8 oz",
+                  "note": "Crawl slowly through cold pools",
+                  "image": "smallmouth-spin-hair-jig-brown-olive-1-8-oz.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Blade bait (silver)",
+                  "note": "Lift-drop vertically in deep slots",
+                  "image": "smallmouth-spin-blade-bait-silver.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "3 in Tube &mdash; green pumpkin / goby (1/8&ndash;1/4 oz)",
+              "note": "Drag and hop over rocky bottom",
+              "image": "smallmouth-spin-3-in-tube-green-pumpkin-goby-1-8-1-4-oz.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "Ned Rig &mdash; green pumpkin",
+              "note": "Deadly in slower pools and seams",
+              "image": "smallmouth-spin-ned-rig-green-pumpkin.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "Jerkbait &mdash; shad / minnow",
+              "note": "Twitch through current breaks",
+              "image": "smallmouth-spin-jerkbait-shad-minnow.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "Crawfish Square-bill Crankbait",
+              "note": "Deflect off the rocks",
+              "image": "smallmouth-spin-crawfish-square-bill-crankbait.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Inline Spinner (Mepps #2&ndash;3, gold)",
+              "note": "Cover riffles and runs",
+              "image": "smallmouth-spin-inline-spinner-mepps-2-3-gold.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        },
+        "pin": {
+          "label": "Recommended Float Rigs",
+          "rules": [
+            {
+              "when": {
+                "clarity": [
+                  "muddy"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Chartreuse/orange jig + minnow under a float",
+                  "note": "Bright profile bass can track in dirty water",
+                  "image": "smallmouth-pin-chartreuse-orange-jig-minnow-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Black/blue tube under a float",
+                  "note": "Dark, high-contrast silhouette through stained current",
+                  "image": "smallmouth-pin-black-blue-tube-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Gold-blade hair jig (orange) under a float",
+                  "note": "Flash and color for low visibility",
+                  "image": "smallmouth-pin-gold-blade-hair-jig-orange-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Live minnow under a float",
+                  "note": "Scent and movement when sight is limited",
+                  "image": "smallmouth-pin-live-minnow-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "White marabou jig under a float",
+                  "note": "High-vis swimming profile in murky water",
+                  "image": "smallmouth-pin-white-marabou-jig-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "clarity": [
+                  "stained"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Chartreuse/white jig + minnow under a float",
+                  "note": "Contrast that shows up in tea-colored water",
+                  "image": "smallmouth-pin-chartreuse-white-jig-minnow-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Tube - black/blue or junebug under a float",
+                  "note": "Bolder color drifted over rocky pools",
+                  "image": "smallmouth-pin-tube-black-blue-or-junebug-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Orange bead / hair jig under a float",
+                  "note": "A little flash and a hot spot",
+                  "image": "smallmouth-pin-orange-bead-hair-jig-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Live minnow or crayfish under a float",
+                  "note": "Natural drift through holding water",
+                  "image": "smallmouth-pin-live-minnow-or-crayfish-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Soft bead (orange) under a float",
+                  "note": "Visible egg on a drag-free drift",
+                  "image": "smallmouth-pin-soft-bead-orange-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "temp": [
+                  "frigid",
+                  "cold"
+                ]
+              },
+              "items": [
+                {
+                  "name": "1/16-1/8 oz hair jig (brown/olive) under a float",
+                  "note": "Crawl slowly - cold bass want an easy, subtle target",
+                  "image": "smallmouth-pin-1-16-1-8-oz-hair-jig-brown-olive-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Downsized tube - green pumpkin under a float",
+                  "note": "Dead-slow drift just off bottom in the deeper pools",
+                  "image": "smallmouth-pin-downsized-tube-green-pumpkin-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Live minnow under a float",
+                  "note": "Hard to beat when the bite is cold and tough",
+                  "image": "smallmouth-pin-live-minnow-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Soft bead (natural) under a float",
+                  "note": "Subtle, drag-free drift through the slow runs",
+                  "image": "smallmouth-pin-soft-bead-natural-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Micro jig + waxworm under a float",
+                  "note": "Finesse for lethargic smallmouth",
+                  "image": "smallmouth-pin-micro-jig-waxworm-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "depth": [
+                  "deep"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Tube under a float - green pumpkin / goby",
+                  "note": "Natural color suspended over rocky pools - add weight to ride just off bottom",
+                  "image": "smallmouth-pin-tube-under-a-float-green-pumpkin-goby.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "1/8 oz jig + minnow under a float",
+                  "note": "Drift the seams just off bottom",
+                  "image": "smallmouth-pin-1-8-oz-jig-minnow-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Live minnow or crayfish under a float",
+                  "note": "Natural drift through holding water",
+                  "image": "smallmouth-pin-live-minnow-or-crayfish-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Soft bead (natural / peach) under a float",
+                  "note": "Match the forage on a drag-free drift",
+                  "image": "smallmouth-pin-soft-bead-natural-peach-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Hair jig (brown) under a float",
+                  "note": "Slow, natural presentation over rock",
+                  "image": "smallmouth-pin-hair-jig-brown-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "Tube under a float - green pumpkin / goby",
+              "note": "Natural color suspended over rocky pools",
+              "image": "smallmouth-pin-tube-under-a-float-green-pumpkin-goby.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "1/8 oz jig + minnow under a float",
+              "note": "Drift the seams just off bottom",
+              "image": "smallmouth-pin-1-8-oz-jig-minnow-under-a-float.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "Live minnow or crayfish under a float",
+              "note": "Natural drift through holding water",
+              "image": "smallmouth-pin-live-minnow-or-crayfish-under-a-float.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "Soft bead (natural / peach) under a float",
+              "note": "Match the forage on a drag-free drift",
+              "image": "smallmouth-pin-soft-bead-natural-peach-under-a-float.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Hair jig (brown) under a float",
+              "note": "Slow, natural presentation over rock",
+              "image": "smallmouth-pin-hair-jig-brown-under-a-float.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        }
+      }
+    },
+    "walleye": {
+      "label": "Walleye",
+      "gear": {
+        "fly": {
+          "label": "Recommended Flies",
+          "rules": [
+            {
+              "when": {
+                "clarity": [
+                  "muddy",
+                  "stained"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Chartreuse/white Clouser Minnow #2-4",
+                  "note": "Bright baitfish profile for off-color water",
+                  "image": "walleye-fly-chartreuse-white-clouser-minnow-2-4.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Gold Clouser Minnow #2",
+                  "note": "Flash near bottom in stained flow",
+                  "image": "walleye-fly-gold-clouser-minnow-2.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "White Zonker / bunny streamer #2",
+                  "note": "High-vis swimming profile through the slots",
+                  "image": "walleye-fly-white-zonker-bunny-streamer-2.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Chartreuse marabou jig-fly",
+                  "note": "Color and movement low and slow",
+                  "image": "walleye-fly-chartreuse-marabou-jig-fly.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Orange-bead leech pattern",
+                  "note": "A hot spot fish can track in dirty water",
+                  "image": "walleye-fly-orange-bead-leech-pattern.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "temp": [
+                  "frigid",
+                  "cold"
+                ]
+              },
+              "items": [
+                {
+                  "name": "White/olive bunny leech #2",
+                  "note": "Slow swing low through the deep slots",
+                  "image": "walleye-fly-white-olive-bunny-leech-2.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Marabou jig-fly (brown)",
+                  "note": "Hop slowly near bottom in cold pools",
+                  "image": "walleye-fly-marabou-jig-fly-brown.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Gold Clouser Minnow #2",
+                  "note": "Slow strip just off bottom",
+                  "image": "walleye-fly-gold-clouser-minnow-2.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Sculpin streamer #4",
+                  "note": "Bounce bottom through deeper holding water",
+                  "image": "walleye-fly-sculpin-streamer-4.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Weighted black Woolly Bugger #4",
+                  "note": "Dead-drift the bottom of the holes",
+                  "image": "walleye-fly-weighted-black-woolly-bugger-4.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "Olive/white Clouser Minnow #2-4",
+              "note": "Natural baitfish strip near bottom",
+              "image": "walleye-fly-olive-white-clouser-minnow-2-4.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "Gold Clouser Minnow #2",
+              "note": "Subtle flash over the slots",
+              "image": "walleye-fly-gold-clouser-minnow-2.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "Olive sculpin streamer #4",
+              "note": "Crawl the rocky bottom and seams",
+              "image": "walleye-fly-olive-sculpin-streamer-4.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "Marabou jig-fly (natural)",
+              "note": "Hop slowly through deeper runs",
+              "image": "walleye-fly-marabou-jig-fly-natural.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "White bunny streamer #2",
+              "note": "Slow swing through low-light holding water",
+              "image": "walleye-fly-white-bunny-streamer-2.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        },
+        "spin": {
+          "label": "Recommended Jigs & Cranks",
+          "rules": [
+            {
+              "when": {
+                "clarity": [
+                  "clear"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Shallow stickbait (Husky Jerk / Rapala P10)",
+                  "note": "Cast and slow-retrieve after dark",
+                  "image": "walleye-spin-shallow-stickbait-husky-jerk-rapala-p10.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Jig + minnow or twister (1/8&ndash;1/4 oz)",
+                  "note": "Hop near bottom in the slots",
+                  "image": "walleye-spin-jig-minnow-or-twister-1-8-1-4-oz.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Silver blade bait",
+                  "note": "Lift-drop in deeper runs",
+                  "image": "walleye-spin-silver-blade-bait.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Hair jig + minnow (1/8 oz)",
+                  "note": "Slow vertical presentation in current",
+                  "image": "walleye-spin-hair-jig-minnow-1-8-oz.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Suspending jerkbait (natural shad)",
+                  "note": "Long pauses in cold, clear water",
+                  "image": "walleye-spin-suspending-jerkbait-natural-shad.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "Chartreuse / firetiger stickbait",
+              "note": "Night casting near the mouth",
+              "image": "walleye-spin-chartreuse-firetiger-stickbait.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "Jig + chartreuse twister",
+              "note": "Bottom hop through slots",
+              "image": "walleye-spin-jig-chartreuse-twister.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "Gold blade bait",
+              "note": "Vibration in off-color water",
+              "image": "walleye-spin-gold-blade-bait.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "Jig + nightcrawler (1/4 oz)",
+              "note": "Drag the slots and current seams",
+              "image": "walleye-spin-jig-nightcrawler-1-4-oz.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Firetiger crankbait",
+              "note": "Cover the lower river and mouth",
+              "image": "walleye-spin-firetiger-crankbait.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        },
+        "pin": {
+          "label": "Recommended Float Rigs",
+          "rules": [
+            {
+              "when": {
+                "clarity": [
+                  "muddy",
+                  "stained"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Chartreuse jig + minnow under a float",
+                  "note": "Bright color walleye can find in stained flow",
+                  "image": "walleye-pin-chartreuse-jig-minnow-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Orange/gold bead under a float",
+                  "note": "High-vis for low light and color",
+                  "image": "walleye-pin-orange-gold-bead-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Glow / white swim jig under a float",
+                  "note": "Stands out in off-color water",
+                  "image": "walleye-pin-glow-white-swim-jig-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Float + jig and nightcrawler",
+                  "note": "Scent and color through the slots",
+                  "image": "walleye-pin-float-jig-and-nightcrawler.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Gold-blade hair jig under a float",
+                  "note": "Flash for murky, pushy water",
+                  "image": "walleye-pin-gold-blade-hair-jig-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "temp": [
+                  "frigid",
+                  "cold"
+                ]
+              },
+              "items": [
+                {
+                  "name": "1/8 oz jig + minnow under a float (slow)",
+                  "note": "Cold walleye want a slow, near-bottom drift",
+                  "image": "walleye-pin-1-8-oz-jig-minnow-under-a-float-slow.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Hair jig (brown/olive) under a float",
+                  "note": "Subtle profile crawled through deep slots",
+                  "image": "walleye-pin-hair-jig-brown-olive-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Live minnow under a float",
+                  "note": "Best bet when the bite is cold and tough",
+                  "image": "walleye-pin-live-minnow-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Soft bead (natural) under a float",
+                  "note": "Slow, drag-free drift in the deeper pools",
+                  "image": "walleye-pin-soft-bead-natural-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Blade bait (silver) - vertical",
+                  "note": "Lift-drop in deep slots for inactive fish",
+                  "image": "walleye-pin-blade-bait-silver-vertical.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "depth": [
+                  "deep"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Jig + minnow under a float",
+                  "note": "Suspend near bottom in the slots - add weight for the deep holes",
+                  "image": "walleye-pin-jig-minnow-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Soft bead (natural) under a float",
+                  "note": "Drift the deeper runs",
+                  "image": "walleye-pin-soft-bead-natural-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "White/chartreuse swim jig under a float",
+                  "note": "Slow drift in low light",
+                  "image": "walleye-pin-white-chartreuse-swim-jig-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Float + nightcrawler",
+                  "note": "Natural drift near the mouth at dusk",
+                  "image": "walleye-pin-float-nightcrawler.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Hair jig (brown) under a float",
+                  "note": "Slow presentation through holding water",
+                  "image": "walleye-pin-hair-jig-brown-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "Jig + minnow under a float",
+              "note": "Suspend near bottom in the slots",
+              "image": "walleye-pin-jig-minnow-under-a-float.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "Soft bead (natural) under a float",
+              "note": "Drift the deeper runs",
+              "image": "walleye-pin-soft-bead-natural-under-a-float.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "White/chartreuse swim jig under a float",
+              "note": "Slow drift in low light",
+              "image": "walleye-pin-white-chartreuse-swim-jig-under-a-float.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "Float + nightcrawler",
+              "note": "Natural drift near the mouth at dusk",
+              "image": "walleye-pin-float-nightcrawler.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Hair jig (brown) under a float",
+              "note": "Slow presentation through holding water",
+              "image": "walleye-pin-hair-jig-brown-under-a-float.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        }
+      }
+    },
+    "catfish": {
+      "label": "Catfish",
+      "gear": {
+        "fly": {
+          "label": "Recommended Flies",
+          "rules": [
+            {
+              "when": {
+                "temp": [
+                  "frigid",
+                  "cold"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Weighted black bunny leech",
+                  "note": "Cold cats are sluggish - dredge slow and deep",
+                  "image": "catfish-fly-weighted-black-bunny-leech.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Large dark articulated streamer",
+                  "note": "Big, slow profile near the bottom of the holes",
+                  "image": "catfish-fly-large-dark-articulated-streamer.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Flesh / worm fly",
+                  "note": "Dead-slow drift through the deepest water",
+                  "image": "catfish-fly-flesh-worm-fly.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Heavy olive sculpin #2",
+                  "note": "Crawl bottom and keep it slow",
+                  "image": "catfish-fly-heavy-olive-sculpin-2.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Black/purple leech",
+                  "note": "Subtle, slow swing in the deep pools",
+                  "image": "catfish-fly-black-purple-leech.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "clarity": [
+                  "muddy",
+                  "stained"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Large white/chartreuse articulated streamer",
+                  "note": "Big, bright profile cats can track in dirty water",
+                  "image": "catfish-fly-large-white-chartreuse-articulated-streamer.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Black/red bulky bunny leech",
+                  "note": "High-contrast silhouette dredged near bottom",
+                  "image": "catfish-fly-black-red-bulky-bunny-leech.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Heavy chartreuse Clouser #1/0",
+                  "note": "Bright flash low in off-color current",
+                  "image": "catfish-fly-heavy-chartreuse-clouser-1-0.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Pink flesh / worm fly",
+                  "note": "Drift slow along the bottom in eddies",
+                  "image": "catfish-fly-pink-flesh-worm-fly.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "White game-changer streamer",
+                  "note": "Lots of movement to draw a reaction",
+                  "image": "catfish-fly-white-game-changer-streamer.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "Large white articulated streamer",
+              "note": "Strip slow along the bottom of deep holes",
+              "image": "catfish-fly-large-white-articulated-streamer.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "Weighted black bunny leech",
+              "note": "Dredge the deepest holding water",
+              "image": "catfish-fly-weighted-black-bunny-leech.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "Heavy Clouser Minnow #1/0",
+              "note": "Get down to the cats near bottom",
+              "image": "catfish-fly-heavy-clouser-minnow-1-0.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "Flesh / worm fly",
+              "note": "Dead-drift slow through the slow eddies",
+              "image": "catfish-fly-flesh-worm-fly.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Olive sculpin streamer #2",
+              "note": "Crawl bottom near cover - niche, but it works",
+              "image": "catfish-fly-olive-sculpin-streamer-2.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        },
+        "spin": {
+          "label": "Recommended Bait Rigs",
+          "rules": [
+            {
+              "when": {
+                "clarity": [
+                  "muddy"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Stink / punch bait",
+                  "note": "Scent shines in dirty water",
+                  "image": "catfish-spin-stink-punch-bait.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Cut bait &mdash; shad or bluegill",
+                  "note": "Bottom rig in the holes",
+                  "image": "catfish-spin-cut-bait-shad-or-bluegill.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Chicken liver",
+                  "note": "Near the mouth and deep pools",
+                  "image": "catfish-spin-chicken-liver.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Shrimp on a circle hook",
+                  "note": "Easy scent bait on the bottom",
+                  "image": "catfish-spin-shrimp-on-a-circle-hook.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Nightcrawler gob",
+                  "note": "Soak the slow eddies",
+                  "image": "catfish-spin-nightcrawler-gob.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "Cut bait &mdash; shad or bluegill",
+              "note": "Slip-sinker rig in deep holes",
+              "image": "catfish-spin-cut-bait-shad-or-bluegill.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "Chicken liver",
+              "note": "Classic channel-cat bait on the bottom",
+              "image": "catfish-spin-chicken-liver.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "Nightcrawler gob",
+              "note": "Soak in holes and near the mouth",
+              "image": "catfish-spin-nightcrawler-gob.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "Live or dead shad",
+              "note": "Bottom rig the deepest pools",
+              "image": "catfish-spin-live-or-dead-shad.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Prepared dip bait (tube)",
+              "note": "Scent trail in slow water",
+              "image": "catfish-spin-prepared-dip-bait-tube.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        },
+        "pin": {
+          "label": "Recommended Float Baits",
+          "rules": [
+            {
+              "when": {
+                "temp": [
+                  "frigid",
+                  "cold"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Cut bait (shad) under a float - deep and slow",
+                  "note": "Cold cats barely move - put scent right on them",
+                  "image": "catfish-pin-cut-bait-shad-under-a-float-deep-and-slow.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Nightcrawler gob under a float",
+                  "note": "Slow drift through the deepest holes",
+                  "image": "catfish-pin-nightcrawler-gob-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Cured shrimp under a float",
+                  "note": "Easy scent for a sluggish cold bite",
+                  "image": "catfish-pin-cured-shrimp-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Chicken liver under a float",
+                  "note": "Soak the slow, deep eddies",
+                  "image": "catfish-pin-chicken-liver-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Live shad under a float",
+                  "note": "Natural movement low in the water column",
+                  "image": "catfish-pin-live-shad-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "clarity": [
+                  "muddy",
+                  "stained"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Cut bait (shad/bluegill) under a float",
+                  "note": "Scent trail cats home in on in dirty water",
+                  "image": "catfish-pin-cut-bait-shad-bluegill-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Stink / punch bait under a float",
+                  "note": "Maximum scent for low visibility",
+                  "image": "catfish-pin-stink-punch-bait-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Chicken liver under a float",
+                  "note": "Classic scent bait drifted through the holes",
+                  "image": "catfish-pin-chicken-liver-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Nightcrawler gob under a float",
+                  "note": "Soak the slow eddies on a drifting float",
+                  "image": "catfish-pin-nightcrawler-gob-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Shrimp on a circle hook under a float",
+                  "note": "Easy, scenty target near the bottom",
+                  "image": "catfish-pin-shrimp-on-a-circle-hook-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "Cut bait (shad/bluegill) under a float",
+              "note": "Drift scent through the deep pools",
+              "image": "catfish-pin-cut-bait-shad-bluegill-under-a-float.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "Live or fresh shad under a float",
+              "note": "Natural movement near bottom in clearer water",
+              "image": "catfish-pin-live-or-fresh-shad-under-a-float.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "Nightcrawler gob under a float",
+              "note": "Soak the holes and slow inside seams",
+              "image": "catfish-pin-nightcrawler-gob-under-a-float.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "Cured shrimp under a float",
+              "note": "Scent in the slow eddies",
+              "image": "catfish-pin-cured-shrimp-under-a-float.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Chicken liver under a float",
+              "note": "Classic channel-cat bait drifted slow",
+              "image": "catfish-pin-chicken-liver-under-a-float.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        }
+      }
+    }
+  }
+}
