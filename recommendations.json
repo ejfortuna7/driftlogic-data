@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-06-23",
+  "updated": "2026-06-30",
   "amazonTag": "rockyriver-20",
   "disclosure": "As an Amazon Associate I earn from qualifying purchases.",
-  "imageBase": "https://raw.githubusercontent.com/ejfortuna7/driftlogic-data/main/img/tackle/",
+  "imageBase": "https://rockyriversteelhead.com/driftlogic/img/tackle/",
   "notes": "Condition-aware tackle data. Engine: first matching rule (top-to-bottom) wins, else gear.items (default). when-keys: clarity/temp/depth/hatch; a key matches if the live value is in its list. current does not affect picks.",
   "species": {
     "steelhead": {
@@ -1905,6 +1905,362 @@
               "name": "Chicken liver under a float",
               "note": "Classic channel-cat bait drifted slow",
               "image": "catfish-pin-chicken-liver-under-a-float.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        }
+      }
+    },
+    "carp": {
+      "label": "Carp",
+      "gear": {
+        "fly": {
+          "label": "Recommended Flies",
+          "rules": [
+            {
+              "when": {
+                "temp": [
+                  "frigid",
+                  "cold"
+                ]
+              },
+              "items": [
+                {
+                  "name": "San Juan Worm (red) #8",
+                  "note": "Dead-drift slow on the bottom for sluggish cold carp",
+                  "image": "carp-fly-san-juan-worm-red-8.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Black Woolly Bugger #8",
+                  "note": "Crawl it dead-slow near bottom",
+                  "image": "carp-fly-black-woolly-bugger-8.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Carp Carrot (olive/tan)",
+                  "note": "Tiny, slow drop right in front of a holding fish",
+                  "image": "carp-fly-carp-carrot-olive-tan.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Soft-hackle nymph #10",
+                  "note": "Subtle profile dredged through the deep flats",
+                  "image": "carp-fly-soft-hackle-nymph-10.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Black bunny leech",
+                  "note": "Slow swing low in the cold pools",
+                  "image": "carp-fly-black-bunny-leech.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "clarity": [
+                  "muddy",
+                  "stained"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Black/red Carp Carrot",
+                  "note": "High-contrast bug carp can find in dirty water",
+                  "image": "carp-fly-black-red-carp-carrot.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "San Juan Worm (red) #8",
+                  "note": "Bold, wiggly profile near the bottom",
+                  "image": "carp-fly-san-juan-worm-red-8.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Chartreuse-bead nymph #10",
+                  "note": "A hot spot for low visibility",
+                  "image": "carp-fly-chartreuse-bead-nymph-10.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Black bunny leech",
+                  "note": "Dark silhouette crawled along bottom",
+                  "image": "carp-fly-black-bunny-leech.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Mulberry / berry fly",
+                  "note": "Drop under overhanging cover when berries fall",
+                  "image": "carp-fly-mulberry-berry-fly.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "Carp Carrot (olive/tan)",
+              "note": "The go-to Rocky River carp fly &mdash; drop it on a feeding fish",
+              "image": "carp-fly-carp-carrot-olive-tan.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "Backstabber (olive)",
+              "note": "Hook-up jig fly crawled slowly to a tailing carp",
+              "image": "carp-fly-backstabber-olive.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "San Juan Worm (red) #8",
+              "note": "Dead-drift on the bottom near rooting fish",
+              "image": "carp-fly-san-juan-worm-red-8.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "Crayfish / Hybrid fly",
+              "note": "Crawl through silt and rock where carp feed",
+              "image": "carp-fly-crayfish-hybrid-fly.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Damsel / dragon nymph #10",
+              "note": "Slow drop in front of cruising carp",
+              "image": "carp-fly-damsel-dragon-nymph-10.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        },
+        "spin": {
+          "label": "Recommended Rigs & Baits",
+          "rules": [
+            {
+              "when": {
+                "clarity": [
+                  "muddy",
+                  "stained"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Flavored sweetcorn on a hair rig",
+                  "note": "Scent and color carp track in off-color water",
+                  "image": "carp-spin-flavored-sweetcorn-on-a-hair-rig.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Fishmeal boilie (method feeder)",
+                  "note": "A pile of scent on the bottom for dirty water",
+                  "image": "carp-spin-fishmeal-boilie-method-feeder.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Bread on a hair rig",
+                  "note": "Soft white target near the bottom",
+                  "image": "carp-spin-bread-on-a-hair-rig.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Pack bait / ground bait ball",
+                  "note": "A cloud of scent that pulls carp in",
+                  "image": "carp-spin-pack-bait-ground-bait-ball.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Worm gob on a bottom rig",
+                  "note": "Natural scent in stained flow",
+                  "image": "carp-spin-worm-gob-on-a-bottom-rig.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "Sweetcorn on a hair rig (method feeder)",
+              "note": "The deadliest river-carp bait &mdash; fish it on the bottom",
+              "image": "carp-spin-sweetcorn-on-a-hair-rig-method-feeder.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "Boilie on a hair rig",
+              "note": "Bolt-rig it over a baited spot in the slow pools",
+              "image": "carp-spin-boilie-on-a-hair-rig.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "Bread on a hair rig",
+              "note": "Cheap and deadly along slow flats",
+              "image": "carp-spin-bread-on-a-hair-rig.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "Pack bait / ground bait ball",
+              "note": "Build a feeding spot near the mouth or marina",
+              "image": "carp-spin-pack-bait-ground-bait-ball.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Nightcrawler on a bottom rig",
+              "note": "Natural bait when carp want a wriggler",
+              "image": "carp-spin-nightcrawler-on-a-bottom-rig.jpg",
+              "asin": "",
+              "rank": 5
+            }
+          ]
+        },
+        "pin": {
+          "label": "Recommended Float Baits",
+          "rules": [
+            {
+              "when": {
+                "temp": [
+                  "frigid",
+                  "cold"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Sweetcorn under a float",
+                  "note": "Cold carp barely move &mdash; park it right on them",
+                  "image": "carp-pin-sweetcorn-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Bread flake under a float",
+                  "note": "Slow, subtle drift through the deep flats",
+                  "image": "carp-pin-bread-flake-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Boilie under a float",
+                  "note": "Scent that draws a sluggish cold bite",
+                  "image": "carp-pin-boilie-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Worm under a float",
+                  "note": "Natural wriggle low in the column",
+                  "image": "carp-pin-worm-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Dough / paste bait under a float",
+                  "note": "Soft scent parked in slow eddies",
+                  "image": "carp-pin-dough-paste-bait-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            },
+            {
+              "when": {
+                "clarity": [
+                  "muddy",
+                  "stained"
+                ]
+              },
+              "items": [
+                {
+                  "name": "Flavored sweetcorn under a float",
+                  "note": "Scent and color carp home in on in dirty water",
+                  "image": "carp-pin-flavored-sweetcorn-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 1
+                },
+                {
+                  "name": "Fishmeal boilie under a float",
+                  "note": "Strong scent trail for low visibility",
+                  "image": "carp-pin-fishmeal-boilie-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 2
+                },
+                {
+                  "name": "Bread flake under a float",
+                  "note": "Soft white profile they can find",
+                  "image": "carp-pin-bread-flake-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 3
+                },
+                {
+                  "name": "Worm gob under a float",
+                  "note": "Natural scent in stained flow",
+                  "image": "carp-pin-worm-gob-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 4
+                },
+                {
+                  "name": "Dough / paste bait under a float",
+                  "note": "Easy scent in the slow eddies",
+                  "image": "carp-pin-dough-paste-bait-under-a-float.jpg",
+                  "asin": "",
+                  "rank": 5
+                }
+              ]
+            }
+          ],
+          "items": [
+            {
+              "name": "Sweetcorn under a float",
+              "note": "Trot a few kernels through slow flats &mdash; carp candy",
+              "image": "carp-pin-sweetcorn-under-a-float.jpg",
+              "asin": "",
+              "rank": 1
+            },
+            {
+              "name": "Bread flake under a float",
+              "note": "Float it over a baited spot in the slow water",
+              "image": "carp-pin-bread-flake-under-a-float.jpg",
+              "asin": "",
+              "rank": 2
+            },
+            {
+              "name": "Boilie under a float",
+              "note": "Scent bait suspended near bottom in the pools",
+              "image": "carp-pin-boilie-under-a-float.jpg",
+              "asin": "",
+              "rank": 3
+            },
+            {
+              "name": "Dough / paste bait under a float",
+              "note": "Soft, scenty drift through holding water",
+              "image": "carp-pin-dough-paste-bait-under-a-float.jpg",
+              "asin": "",
+              "rank": 4
+            },
+            {
+              "name": "Worm under a float",
+              "note": "Natural drift near the mouth and marina",
+              "image": "carp-pin-worm-under-a-float.jpg",
               "asin": "",
               "rank": 5
             }
